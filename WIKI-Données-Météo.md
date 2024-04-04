@@ -1,6 +1,3 @@
-WIKI Données Météo
-=================
-
 Une série de liens, outils et informations autour des fichiers météo pour une utilisation dans les modélisations thermiques, énergétiques ou de confort du bâtiment ou des espaces urbains (EPW)
 Commencé sur la base d'un Copier-coller de la page [EN] de Matthew Dahlhausen [original](https://github.com/mdahlhausen/epwvis/wiki/Weather-Data-Wiki/)
 
