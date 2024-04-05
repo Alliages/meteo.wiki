@@ -52,7 +52,7 @@ Il existe deux grandes façons de générer des fichiers de prévisions météor
 - (gratuit) [Future Weather Generator](https://future-weather-generator.adai.pt/), est une application Java destinée aux chercheurs et aux professionnels de la conception de bâtiments. L'application transforme les fichiers .epw, en fonction des futurs scénarios de changement climatique.
 - (gratuit et payant) [DRIAS](https://www.drias-climat.fr/), permet de fournir des sources de données (pas des .epw) sur la météo futur en France
 - (gratuit, tuto) [Tuto : évaluer le besoin en climatisation avec un réchauffement de 4°C (ou comment réaliser des projections climatiques “TRACC”)](https://callendar.medium.com/tuto-r%C3%A9aliser-des-projections-climatique-pour-le-sc%C3%A9nario-4-c-du-plan-national-dadaptation-6529ab3d6522) par Callendar
-- (gratuit)[Projections du PNACC3](https://pnacc3.climint.com/), Cette application permet d'extraire simplement les projections climatiques de référence du prochain Plan National d'Adaptation au Changement Climatique pour n'importe quel lieu en France métropolitaine et de donner des chiffres clés
+- (gratuit) [Projections du PNACC3](https://pnacc3.climint.com/), Cette application de Callendar permet d'extraire simplement les projections climatiques de référence du prochain Plan National d'Adaptation au Changement Climatique pour n'importe quel lieu en France métropolitaine et de donner des chiffres clés
 
 Climat urbain et ajustements météorologiques
 ---------------------------------
@@ -71,6 +71,8 @@ Sources des fichiers météo
 -   (Gratuit/€) [Best Free Alternatives to the Wunderground Weather API](https://medium.com/@imdipto/best-free-alternatives-to-the-wunderground-weather-api-21acb22450e6)
 -   (Gratuit) [National Solar Radiation Database](https://nsrdb.nrel.gov/) Source de données météorologiques utilisée par la plupart des outils ci-dessus. Vous devrez générer vos propres fichiers météo à partir des données.
 -   (Gratuit) [Données RE2020](http://www.batiment-energiecarbone.fr/projet-de-documents-methode-pour-la-reglementation-a126.html)
+-   (Gratuit) [La météo et le climat en Open Data](https://meteo.data.gouv.fr/), de Data Gouv Français
+-   (Gratuit) [Climate Data Store](https://cds.climate.copernicus.eu/), de Copernicus ECMWF
 
 Outils d'analyse météorologique
 ----------------------
@@ -147,7 +149,9 @@ Ateliers, cours et ressources supplémentaires
 Contributeurs
 ------------
 
--   Guillaume Meunier
+- Guillaume Meunier
+- Thibault Laconde
+- Jérémy Ranty
 
 [les créateurs d'origine](https://github.com/mdahlhausen/epwvis/wiki/Weather-Data-Wiki#contributors)
 
