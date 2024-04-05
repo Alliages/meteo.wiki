@@ -145,6 +145,7 @@ Ateliers, cours et ressources supplémentaires
 -   [Autodesk Climate & Site Analysis Wiki](https://web.archive.org/web/20161119155023/http://sustainabilityworkshop.autodesk.com/buildings/climate-site-analysis) demonstrates a climate analysis. Autodesk Ecotect product is discontinued, so repeating this analysis will require another tool.
 -   Diego Ibarra's [Climate Analysis Workshop slides](https://web.archive.org/web/20140511195223/http://www.gsd.harvard.edu/research/gsdsquare/Publications/ClimateAnalysisWorkshop.pdf)
 -   [comprendre les DJU](https://www.linkedin.com/posts/meunierguillaume_dju-baestiment-teamneutralite-activity-6981114243764862976-vR_e/), post Linkedin de Guillaume Meunier
+-   [Utilization of Climate Files Predicting Future Weather in Dynamic Building Performance Simulation](https://iopscience.iop.org/article/10.1088/1742-6596/2069/1/012070)
 
 Contributeurs
 ------------
