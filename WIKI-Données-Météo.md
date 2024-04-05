@@ -74,6 +74,7 @@ Sources des fichiers météo
 -   (Gratuit) [InfoClimat](https://www.infoclimat.fr/opendata/), données brut à télécharger avec une API
 -   (Gratuit/€) [Best Free Alternatives to the Wunderground Weather API](https://medium.com/@imdipto/best-free-alternatives-to-the-wunderground-weather-api-21acb22450e6)
 -   (Gratuit) [National Solar Radiation Database](https://nsrdb.nrel.gov/) Source de données météorologiques utilisée par la plupart des outils ci-dessus. Vous devrez générer vos propres fichiers météo à partir des données.
+-   (Gratuit) [Données RE2020](http://www.batiment-energiecarbone.fr/projet-de-documents-methode-pour-la-reglementation-a126.html)
 
 Outils d'analyse météorologique
 ----------------------
