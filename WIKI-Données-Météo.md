@@ -27,6 +27,8 @@ Les .epw peuvent cacher en réalité **de nombreux formats de fichier météo** 
 - AMY (.epw) Fichiers météorologiques de l'année météorologique annuelle. Les conditions météorologiques d'une année spécifique, utilisées pour calibrer un modèle énergétique.
 - N'importe quelle type de fichier météo peut-être enregistré au format .epw
 
+![](https://github.com/Alliages/meteo/blob/main/Capture%20d'%C3%A9cran%202024-04-05%20084213.png)
+
 Design Day Météo
 ------------------
 
@@ -44,27 +46,20 @@ Il existe deux grandes façons de générer des fichiers de prévisions météor
 - ($, gratuit si vous fournissez des données) [Indra](https://github.com/paragrastogi/SyntheticWeather) Créez des séries temporelles météorologiques synthétiques à partir d'un enregistrement météorologique court d'au moins un an.
 
 - ($) [WeatherShift](https://weathershift.com/). L'outil WeatherShift™ utilise des données issues de la modélisation du changement climatique mondial pour produire des fichiers météorologiques .epw et des fichiers Design Day ajustés en fonction de l'évolution des conditions climatiques. Les données projetées peuvent être visualisées pour plusieurs périodes futures en fonction du scénario d'émission sélectionné.
-
 - (Gratuit) [CCWorldWeatherGen](http://www.energy.soton.ac.uk/ccworldweathergen/) Le générateur de fichiers météorologiques mondiaux sur les changements climatiques (CCWorldWeatherGen) vous permet de générer des fichiers météorologiques sur les changements climatiques pour des sites du monde entier, prêts à être utilisés dans des programmes de simulation des performances des bâtiments.
-
 - (Gratuit, données uniquement*) [NARCCAP](http://www.narccap.ucar.edu/) Données météorologiques futures pour différents scénarios climatiques uniquement États-Unis, Canada et nord du Mexique. Nécessité de traduire en format .epw.
-
 -  (gratuit) [epwshiftr](https://ideas-lab-nus.github.io/epwshiftr/), script en language R qui permet de créer les futurs fichiers météo EnergyPlus en utilisant les données CMIP6
-
 - (Payant) [Meteonorm](https://meteonorm.com/en/), un logiciel complet qui combine des sources de station météo et des modèles de calcul pour interpoler des fichiers météo. Il comprend trois scénarios du GIEC et permet des projections jusqu'en 2100.
-
 - (gratuit) [Future Weather Generator](https://future-weather-generator.adai.pt/), est une application Java destinée aux chercheurs et aux professionnels de la conception de bâtiments. L'application transforme les fichiers .epw, en fonction des futurs scénarios de changement climatique.
-
 - (gratuit et payant) [DRIAS](https://www.drias-climat.fr/), permet de fournir des sources de données (pas des .epw) sur la météo futur en France
-
 - (gratuit, tuto) [Tuto : évaluer le besoin en climatisation avec un réchauffement de 4°C (ou comment réaliser des projections climatiques “TRACC”)](https://callendar.medium.com/tuto-r%C3%A9aliser-des-projections-climatique-pour-le-sc%C3%A9nario-4-c-du-plan-national-dadaptation-6529ab3d6522) par Callendar
-
 - (gratuit)[Projections du PNACC3](https://pnacc3.climint.com/), Cette application permet d'extraire simplement les projections climatiques de référence du prochain Plan National d'Adaptation au Changement Climatique pour n'importe quel lieu en France métropolitaine et de donner des chiffres clés
 
 Climat urbain et ajustements météorologiques
 ---------------------------------
 
 - (Gratuit) [Urban Weather Generator - UWG](https://urbanmicroclimate.scripts.mit.edu/uwg.php), ancienne version. Également [disponible sur Github](https://github.com/hansukyang/UWG_Matlab) (nécessite Matlab). Mais surtout la dernière version python parfaitement fonctionnelle [UWG Python par Ladybug](https://github.com/ladybug-tools/uwg)
+- (Payant) [Meteonorm intègre l'ICU](https://meteonorm.com/en/changelog#meteonorm-7-3-3) via H2020 climate-fit.city
 
 Sources des fichiers météo
 --------------------
@@ -92,6 +87,8 @@ Outils d'analyse météorologique
 - (Gratuit) [DView](https://beopt.nrel.gov/downloadDView) Un outil qui permet de visualiser et d'exécuter des statistiques de base sur les fichiers météorologiques. Développé par le NREL dans le cadre de la bibliothèque BeOpt.
 - (Gratuit) [EnergyPlus - les logiciels auxiliaires](https://energyplus.net/), avec par exemple le Weather Converter program
 - (Gratuit) [DegreeDays](http://www.degreedays.net/) - outil en ligne pour générer des degrés-jours de chauffage et de refroidissement.
+- (Gratuit) [Indice de rigueur - Degrés-jours unifiés aux niveaux national, régional et départemental](https://www.statistiques.developpement-durable.gouv.fr/indice-de-rigueur-degres-jours-unifies-aux-niveaux-national-regional-et-departemental), les chiffres de l'état Français
+- (Gratuit) [Calcul des DJU](https://cegibat.grdf.fr/simulateur/calcul-dju), via CEGIBAT
 
 Types d'analyses et de graphiques météorologiques
 --------------------------------------
@@ -128,10 +125,8 @@ Ressources de code pertinentes
 -----------------------
 
 -   [Description du format de fichier EPW](https://bigladdersoftware.com/epx/docs/8-9/auxiliary-programs/energyplus-weather-file-epw-data-dictionary.html), tout comprendre du format EPW chez Big Ladder
--   [pyepw](https://github.com/rbuffat/pyepw) - python script for parsing EPW files
+-   [pyepw](https://github.com/rbuffat/pyepw) - python script for parsing EPW files, la version plus légère [Lightweight EPW](https://github.com/building-energy/epw) 
 -   [ladybug parser](https://github.com/ladybug-analysis-tools/ladybug/blob/master/ladybug/epw.py) - script that processes epw files in python for Ladybug
--   [empsy](http://klimaat.ca/emspy/) - make your own weather files by simulating the world!
--   [epwvis](https://github.com/mdahlhausen/epwvis) - javascript for parsing EPW files
 
 Conseils pour l'utilisation des données météorologiques
 ---------------------------
@@ -148,6 +143,7 @@ Ateliers, cours et ressources supplémentaires
 -   IBPSA USA webinar on [Weather Data for Energy Modeling](https://web.archive.org/web/20180331210429/http://www.formfollowsperformance.com/2016/01/webinar-weather-data-for-energy-modeling/)
 -   [Autodesk Climate & Site Analysis Wiki](https://web.archive.org/web/20161119155023/http://sustainabilityworkshop.autodesk.com/buildings/climate-site-analysis) demonstrates a climate analysis. Autodesk Ecotect product is discontinued, so repeating this analysis will require another tool.
 -   Diego Ibarra's [Climate Analysis Workshop slides](https://web.archive.org/web/20140511195223/http://www.gsd.harvard.edu/research/gsdsquare/Publications/ClimateAnalysisWorkshop.pdf)
+-   [comprendre les DJU](https://www.linkedin.com/posts/meunierguillaume_dju-baestiment-teamneutralite-activity-6981114243764862976-vR_e/), post Linkedin de Guillaume Meunier
 
 Contributors
 ------------
