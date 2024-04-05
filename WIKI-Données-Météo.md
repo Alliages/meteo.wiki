@@ -2,6 +2,8 @@ Une série de liens, outils et informations autour des fichiers météo pour une
 
 Wiki commencé sur la base d'un copier-coller de la page [EN] de Matthew Dahlhausen [original](https://github.com/mdahlhausen/epwvis/wiki/Weather-Data-Wiki/)
 
+![](https://github.com/Alliages/meteo/blob/main/Capture%20d'%C3%A9cran%202024-04-05%20062920.png)
+
 Pourquoi nous nous intéressons à la météo
 -------------------------
 
