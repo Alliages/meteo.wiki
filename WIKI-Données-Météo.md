@@ -145,7 +145,7 @@ Ateliers, cours et ressources supplémentaires
 -   Diego Ibarra's [Climate Analysis Workshop slides](https://web.archive.org/web/20140511195223/http://www.gsd.harvard.edu/research/gsdsquare/Publications/ClimateAnalysisWorkshop.pdf)
 -   [comprendre les DJU](https://www.linkedin.com/posts/meunierguillaume_dju-baestiment-teamneutralite-activity-6981114243764862976-vR_e/), post Linkedin de Guillaume Meunier
 
-Contributors
+Contributeurs
 ------------
 
 -   Guillaume Meunier
