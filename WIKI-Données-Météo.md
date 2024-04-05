@@ -18,7 +18,9 @@ Types de fichiers météorologiques
 ----------------------
 
 - Design Days (.ddy) Jours de conception météorologique utilisés pour le dimensionnement des équipements de CVC (monde Anglo-Saxons).
-Les .epw peuvent cacher en réalité de nombreux format de fichier météo :
+
+Les .epw peuvent cacher en réalité **de nombreux formats de fichier météo** (voir tout en bas la description du format) :
+
 - TMY, TMY2, TMY3 (.epw) Fichiers météorologiques de l'année météorologique type. TMY3 est le plus courant et représente une moyenne de 30 ans de conditions météorologiques pour un lieu donné. Utilisé pour les simulations énergétiques en vue d'améliorer l'efficacité énergétique.
 - TMY3, TMY5, TMY7, TMY10 (.epw) Fichiers météorologiques de l'année météorologique typique, mais des 3, 5, 7 ou 10 dernières années. Le "3" dans TMY3 a une signification différente dans ce cas. Utile pour la conception à court terme et les estimations d'efficacité énergétique localisées.
 - XMY (.epw) Fichiers météorologiques de l'année météorologique extrême, similaires à TMY mais prenant en compte les conditions météorologiques extrêmes au lieu des conditions météorologiques moyennes ou représentatives. Utile pour les simulations de résilience et pour garantir un fonctionnement sans consommation d'énergie, même lors d'années extrêmes.
@@ -125,7 +127,7 @@ Posts pertinents sur Unmet Hours
 Ressources de code pertinentes
 -----------------------
 
--   [Description du format de fichier EPW](https://bigladdersoftware.com/epx/docs/8-9/auxiliary-programs/energyplus-weather-file-epw-data-dictionary.html)
+-   [Description du format de fichier EPW](https://bigladdersoftware.com/epx/docs/8-9/auxiliary-programs/energyplus-weather-file-epw-data-dictionary.html), tout comprendre du format EPW chez Big Ladder
 -   [pyepw](https://github.com/rbuffat/pyepw) - python script for parsing EPW files
 -   [ladybug parser](https://github.com/ladybug-analysis-tools/ladybug/blob/master/ladybug/epw.py) - script that processes epw files in python for Ladybug
 -   [empsy](http://klimaat.ca/emspy/) - make your own weather files by simulating the world!
