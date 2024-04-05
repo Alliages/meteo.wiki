@@ -73,6 +73,7 @@ Sources des fichiers météo
 -   (Gratuit) [Données RE2020](http://www.batiment-energiecarbone.fr/projet-de-documents-methode-pour-la-reglementation-a126.html)
 -   (Gratuit) [La météo et le climat en Open Data](https://meteo.data.gouv.fr/), de Data Gouv Français
 -   (Gratuit) [Climate Data Store](https://cds.climate.copernicus.eu/), de Copernicus ECMWF
+-   (Gratuit) [ClimateCharts.net](https://climatecharts.net/), Une application permettant de créer des cartes météorologiques pour des lieux du monde entier
 
 Outils d'analyse météorologique
 ----------------------
