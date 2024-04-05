@@ -65,7 +65,7 @@ Sources des fichiers météo
 
 -   (Gratuit) [Ladybug epwmap](https://www.ladybug.tools/epwmap/), une version carte mondiale des données météorologiques librement disponibles, y compris les données d'[EnergyPlus Weather Data](https://energyplus.net/weather)
 -   (Gratuit) [OneBuilding.org](http://climate.onebuilding.org/)
--   (€) [MeteoNorm](https://meteonorm.com/en/), Le logiciel de création de fichier météo interpolés
+-   (€) [MeteoNorm](https://meteonorm.com/en/), Le logiciel de création de fichier météo interpolés qui permet aussi de créer des .epw à partir de données externes
 -   (€) [White Box Technologies](http://weather.whiteboxtechnologies.com/)
 -   (Gratuit) [InfoClimat](https://www.infoclimat.fr/opendata/), données brut à télécharger avec une API
 -   (Gratuit/€) [Best Free Alternatives to the Wunderground Weather API](https://medium.com/@imdipto/best-free-alternatives-to-the-wunderground-weather-api-21acb22450e6)
