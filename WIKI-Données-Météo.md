@@ -15,18 +15,19 @@ Pourquoi nous nous intéressons à la météo
 Types de fichiers météorologiques
 ----------------------
 
-- Design Days (.ddy) Jours de conception météorologique utilisés pour le dimensionnement des équipements de CVC.
+- Design Days (.ddy) Jours de conception météorologique utilisés pour le dimensionnement des équipements de CVC (monde Anglo-Saxons).
+Les .epw peuvent cacher en réalité de nombreux format de fichier météo :
 - TMY, TMY2, TMY3 (.epw) Fichiers météorologiques de l'année météorologique type. TMY3 est le plus courant et représente une moyenne de 30 ans de conditions météorologiques pour un lieu donné. Utilisé pour les simulations énergétiques en vue d'améliorer l'efficacité énergétique.
 - TMY3, TMY5, TMY7, TMY10 (.epw) Fichiers météorologiques de l'année météorologique typique, mais des 3, 5, 7 ou 10 dernières années. Le "3" dans TMY3 a une signification différente dans ce cas. Utile pour la conception à court terme et les estimations d'efficacité énergétique localisées.
 - XMY (.epw) Fichiers météorologiques de l'année météorologique extrême, similaires à TMY mais prenant en compte les conditions météorologiques extrêmes au lieu des conditions météorologiques moyennes ou représentatives. Utile pour les simulations de résilience et pour garantir un fonctionnement sans consommation d'énergie, même lors d'années extrêmes.
 - AMY (.epw) Fichiers météorologiques de l'année météorologique annuelle. Les conditions météorologiques d'une année spécifique, utilisées pour calibrer un modèle énergétique.
+- N'importe quelle type de fichier météo peut-être enregistré au format .epw
 
 Design Day Météo
 ------------------
 
 -   [ASHRAE Climatic Design Conditions 2009/2013/2017](http://ashrae-meteo.info/)
--   ASHRAE 2017 Définitions des conditions de conception au format E+ : [Annuel](http://energyplus.helpserve.com/Knowledgebase/Article/View/145), [Mensuel](http://energyplus.helpserve.com/Knowledgebase/Article/View/146)
--   ASHRAE 2013 Définitions des conditions de conception au format E+ : [Annuel](http://energyplus.helpserve.com/knowledgebase/article/View/129/47/design-conditions-definitions-annual-for-all-ashrae-2013-design-condition-locations), [Mensuel](http://energyplus.helpserve.com/knowledgebase/article/View/130/47/design-conditions-definitions-monthly-all-regions-for-all-ashrae-2013-design-condition-locations)
+-   ASHRAE 2017 Définitions des conditions de conception au format EnergyPlus (E+) : [Annuel](https://energyplushelp.freshdesk.com/support/solutions/articles/67000709369-2017-annual-design-conditions-definitions-for-all-ashrae-design-condition-locations), [Mensuel](https://energyplushelp.freshdesk.com/support/solutions/articles/67000709378-2017-monthly-design-conditions-definitions-individual-regions-for-all-ashrae-design-condition-locat)
 - Les fichiers .ddy des données de conception ASHRAE 2009 sont distribués avec les données TMY3 pour ce lieu, si elles sont disponibles.
 
 Fiches météo du futur
@@ -34,63 +35,58 @@ Fiches météo du futur
 
 Le changement climatique évolue suffisamment vite pour que les ensembles de données TMY3 ne soient plus valables pour la modélisation des charges ou de l'énergie dans plusieurs décennies. Le temps futur est prédit en utilisant un modèle de circulation globale (GCM) à fine résolution et en simulant le temps futur.
 
-Il existe deux façons de générer des fichiers de prévisions météorologiques. Les approches *Morphing* utilisent un fichier météorologique existant et décalent chaque température horaire d'une valeur fixe, puis ajustent l'humidité en conséquence. Les approches *probabilistes* utilisent un simulateur météorologique pour générer un ensemble de fichiers météorologiques futurs et choisissent ensuite des fichiers représentatifs de l'ensemble. Les approches probabilistes permettent de comprendre comment le changement climatique influence la durée et la gravité des vagues de chaleur, des sécheresses, des vagues de froid et d'autres phénomènes météorologiques ; il s'agit de l'approche privilégiée.
+Il existe deux grandes façons de générer des fichiers de prévisions météorologiques. Les approches *Morphing* utilisent un fichier météorologique existant et décalent chaque température horaire d'une valeur (souvent fixe), puis ajustent l'humidité en conséquence. Les approches *probabilistes* utilisent un simulateur météorologique pour générer un ensemble de fichiers météorologiques futurs et choisissent ensuite des fichiers représentatifs de l'ensemble. Les approches probabilistes permettent de comprendre comment le changement climatique influence la durée et la gravité des vagues de chaleur, des sécheresses, des vagues de froid et d'autres phénomènes météorologiques ; il s'agit de l'approche privilégiée.
 
 - ($, gratuit si vous fournissez des données) [Indra](https://github.com/paragrastogi/SyntheticWeather) Créez des séries temporelles météorologiques synthétiques à partir d'un enregistrement météorologique court d'au moins un an.
 
-- ($) [WeatherShift](http://www.weather-shift.com/) Génère des fichiers météorologiques futurs pour 250 villes en 2020, 2050 et 2080. Il crée ces fichiers à partir du fichier TMY3 en appliquant un facteur d'échelle dérivé de 14 modèles GCM exécutant le scénario RCP 8.5 du GIEC.
+- ($) [WeatherShift](https://weathershift.com/). L'outil WeatherShift™ utilise des données issues de la modélisation du changement climatique mondial pour produire des fichiers météorologiques .epw et des fichiers Design Day ajustés en fonction de l'évolution des conditions climatiques. Les données projetées peuvent être visualisées pour plusieurs périodes futures en fonction du scénario d'émission sélectionné.
 
 - (Gratuit) [CCWorldWeatherGen](http://www.energy.soton.ac.uk/ccworldweathergen/) Le générateur de fichiers météorologiques mondiaux sur les changements climatiques (CCWorldWeatherGen) vous permet de générer des fichiers météorologiques sur les changements climatiques pour des sites du monde entier, prêts à être utilisés dans des programmes de simulation des performances des bâtiments.
 
-- (Gratuit, données uniquement*) [NARCCAP](http://www.narccap.ucar.edu/) Données météorologiques futures pour différents scénarios climatiques. Nécessité de traduire en format .epw.
+- (Gratuit, données uniquement*) [NARCCAP](http://www.narccap.ucar.edu/) Données météorologiques futures pour différents scénarios climatiques uniquement États-Unis, Canada et nord du Mexique. Nécessité de traduire en format .epw.
 
-- Tiré de ASHRAE HOF 2013 :
+-  (gratuit) [epwshiftr](https://ideas-lab-nus.github.io/epwshiftr/), script en language R qui permet de créer les futurs fichiers météo EnergyPlus en utilisant les données CMIP6
 
-    - Les résultats, moyennés sur tous les sites, sont les suivants :
-        - La température annuelle sèche au thermomètre de 99,6 % a augmenté de 2,74 °F.
-        - La température annuelle sèche de 0,4 % a augmenté de 1,42 °F.
-        - Le point de rosée annuel a augmenté de 0,99°F
-        - Les degrés-jours de chauffage (base 65°F) ont diminué de 427°F-jours.
-        - Les degrés-jours de refroidissement (base 50°F) ont augmenté de 245°F-jours.
+- (Payant) [Meteonorm](https://meteonorm.com/en/), un logiciel complet qui combine des sources de station météo et des modèles de calcul pour interpoler des fichiers météo. Il comprend trois scénarios du GIEC et permet des projections jusqu'en 2100.
 
-Climat urbain ajustements météorologiques
+- (gratuit) [Future Weather Generator](https://future-weather-generator.adai.pt/), est une application Java destinée aux chercheurs et aux professionnels de la conception de bâtiments. L'application transforme les fichiers .epw, en fonction des futurs scénarios de changement climatique.
+
+- (gratuit et payant) [DRIAS](https://www.drias-climat.fr/), permet de fournir des sources de données (pas des .epw) sur la météo futur en France
+
+- (gratuit, tuto) [Tuto : évaluer le besoin en climatisation avec un réchauffement de 4°C (ou comment réaliser des projections climatiques “TRACC”)](https://callendar.medium.com/tuto-r%C3%A9aliser-des-projections-climatique-pour-le-sc%C3%A9nario-4-c-du-plan-national-dadaptation-6529ab3d6522) par Callendar
+
+- (gratuit)[Projections du PNACC3](https://pnacc3.climint.com/), Cette application permet d'extraire simplement les projections climatiques de référence du prochain Plan National d'Adaptation au Changement Climatique pour n'importe quel lieu en France métropolitaine et de donner des chiffres clés
+
+Climat urbain et ajustements météorologiques
 ---------------------------------
 
-- (Gratuit) [Générateur de météo urbaine](http://urbanmicroclimate.scripts.mit.edu/index.php). Également [disponible sur Github](https://github.com/hansukyang/UWG_Matlab). (nécessite Matlab)
+- (Gratuit) [Urban Weather Generator - UWG](https://urbanmicroclimate.scripts.mit.edu/uwg.php), ancienne version. Également [disponible sur Github](https://github.com/hansukyang/UWG_Matlab) (nécessite Matlab). Mais surtout la dernière version python parfaitement fonctionnelle [UWG Python par Ladybug](https://github.com/ladybug-tools/uwg)
 
 Sources des fichiers météo
 --------------------
 
--   (Gratuit) [epwmap](http://mostapharoudsari.github.io/epwmap/), une version carte mondiale des données météorologiques librement disponibles, y compris les données d'[EnergyPlus Weather Data](https://energyplus.net/weather)
+-   (Gratuit) [Ladybug epwmap](https://www.ladybug.tools/epwmap/), une version carte mondiale des données météorologiques librement disponibles, y compris les données d'[EnergyPlus Weather Data](https://energyplus.net/weather)
 -   (Gratuit) [OneBuilding.org](http://climate.onebuilding.org/)
--   (Gratuit) [Fichiers de l'année météorologique réelle localisée](https://energysystems.mech.utah.edu/laf/)
--   (€) [Weather Analytics](http://www.weatheranalytics.com/wa/) - vend des données AMY, TMY3, TMY5, TMY7, TMY10 and XMY (*doit être acheté par l'intermédiaire d'IES-VE*). Lieu spécifique ; il ne doit pas nécessairement s'agir d'une station météorologique commerciale.
+-   (€) [MeteoNorm](https://meteonorm.com/en/), Le logiciel de création de fichier météo interpolés
 -   (€) [White Box Technologies](http://weather.whiteboxtechnologies.com/)
--   (€) [Weather Source](http://weather-source.com/)
--   (€) [WeatherShift](http://www.weather-shift.com/) Acheter des données météorologiques futures à l'aide d'une approche de morphing
--   (€) La météo de la zone climatique de la Californie est disponible dans les données T24 distribuées avec CBECC-COM..
--   (Gratuit/€) [WeatherUnderground](https://www.wunderground.com/weather/api) dispose de données météorologiques historiques remontant à plusieurs années pour de nombreuses stations. Il existe une API gratuite pour 500 requêtes par jour, avec un maximum de 10 par minute. Vous pouvez créer votre propre script pour récupérer les données, voir : [ce post de stackexchange](http://opendata.stackexchange.com/questions/4242/historical-weather-data) pour un exemple.
+-   (Gratuit) [InfoClimat](https://www.infoclimat.fr/opendata/), données brut à télécharger avec une API
+-   (Gratuit/€) [Best Free Alternatives to the Wunderground Weather API](https://medium.com/@imdipto/best-free-alternatives-to-the-wunderground-weather-api-21acb22450e6)
 -   (Gratuit) [National Solar Radiation Database](https://nsrdb.nrel.gov/) Source de données météorologiques utilisée par la plupart des outils ci-dessus. Vous devrez générer vos propres fichiers météo à partir des données.
 
 Outils d'analyse météorologique
 ----------------------
 
 - (Gratuit) [epwvis](https://mdahlhausen.github.io/epwvis/) Outil de visualisation et d'analyse des fichiers .epw.
-- (Gratuit) [epwvis-compare](http://jess.ensims.com/epw_compare.html) epwvis, mais compare les fichiers météorologiques.
+- (Gratuit) [CBE Clima Tool](https://cbe.berkeley.edu/research/clima-tool/), Une application en ligne d'analyse et de visualisation du climat.
+- (Gratuit) [Andrew Marsh Software](https://andrewmarsh.com/software/), une serie d'outils en ligne pour regarder le climat (mais pas que)
 - (Gratuit) [WeatherSpark](https://weatherspark.com/) Merveilleux site de résumés climatiques graphiques et textuels.
 - (Gratuit) [ClimaPlus](http://climaplusbeta.com/) Un outil de conception préliminaire avec des graphiques des conditions extérieures et intérieures pour les bâtiments à ventilation naturelle et à mode mixte.
-- (Gratuit) [Ladybug](http://www.grasshopper3d.com/group/ladybug) Ladybug est un plugin environnemental gratuit et open source pour Grasshopper qui aide les concepteurs à créer une architecture respectueuse de l'environnement. La première étape est l'analyse des données météorologiques.
-- (Gratuit) [Dragonfly](https://github.com/chriswmackey/Dragonfly) Déformation de fichiers climatiques basés sur des données satellitaires, des paramètres de morphologie urbaine ou des scénarios de changements climatiques futurs.
+- (Gratuit/Payant) [Ladybug](https://www.ladybug.tools/ladybug.html) Ladybug est un plugin environnemental gratuit et open source pour Grasshopper qui aide les concepteurs à créer une architecture respectueuse de l'environnement. La première étape est l'analyse des données météorologiques.
+- (Gratuit/Payant) [Ladybug - Pollination](https://www.pollination.cloud/apps) maintenant en version en dehors de Rhinoceros3D
+- (Gratuit) [Dragonfly](https://www.ladybug.tools/dragonfly.html) via UWG (voir plus haut) déformation de fichiers climatiques basés sur des données satellitaires, des paramètres de morphologie urbaine ou des scénarios de changements climatiques futurs.
 - (Gratuit) [DView](https://beopt.nrel.gov/downloadDView) Un outil qui permet de visualiser et d'exécuter des statistiques de base sur les fichiers météorologiques. Développé par le NREL dans le cadre de la bibliothèque BeOpt.
-- (Gratuit) [ClimateConsultant](http://www.energy-design-tools.aud.ucla.edu/climate-consultant/request-climate-consultant.php) - logiciel autonome permettant de générer de nombreuses options de conception pour les fichiers météorologiques. [Les architectes semblent vraiment apprécier](http://www.aiatopten.org/) la superposition des stratégies de conception sur la carte psychrométrique.
-- (Gratuit) [Elements](http://bigladdersoftware.com/projects/elements/) Elements est un logiciel libre, gratuit et multiplateforme permettant de créer et d'éditer des fichiers météorologiques personnalisés pour la modélisation énergétique des bâtiments.
-- (Gratuit) [klimmat](http://epw.klimaat.ca/) - rapport pdf basé sur les fichiers météorologiques .epw à travers le monde.
-- (Gratuit) [DegreeDays](http://www.degreedays.net/) - outil en ligne pour générer des degrés-jours de chauffage et de refroidissement. Les données mensuelles ne remontent qu'à 36 mois. Si vous voulez remonter plus loin, allez à la source :
-- (Gratuit) [Weather Underground](https://www.wunderground.com/) - Malgré son nom, ce site contient de nombreuses données météorologiques de surface pour de nombreux sites hyperlocaux, depuis aussi longtemps qu'une station existe. Bonnes visualisations également.
-- (Gratuit) [LMNts architects](https://web.archive.org/web/20151114233208/http://lmnarchitects.com/tech-studio/wp-content/uploads/sites/4/2014/04/Climate/epw-6hour.html) coordonnées parallèles pour l'analyse des composantes des données météorologiques.
-- (Gratuit) [ODS Wind Rose](https://www.ods-engineering.com/tools/weather/) Génère des roses des vents à partir d'un fichier .epw et génère un rapport .pdf téléchargeable.
-- ($) [Climate Tool](http://www.climate-tool.com/en/links.html) Beaucoup d'outils intéressants pour l'analyse du climat, similaires à ClimateConsultant, mais avec plus de fonctionnalités. Calcul du potentiel des stratégies de chauffage/refroidissement, y compris : ventilation naturelle, refroidissement nocturne, refroidissement par évaporation, chauffage solaire passif et refroidissement solaire passif.
-- ($) IES excel macro
+- (Gratuit) [EnergyPlus - les logiciels auxiliaires](https://energyplus.net/), avec par exemple le Weather Converter program
+- (Gratuit) [DegreeDays](http://www.degreedays.net/) - outil en ligne pour générer des degrés-jours de chauffage et de refroidissement.
 
 Types d'analyses et de graphiques météorologiques
 --------------------------------------
