@@ -7,6 +7,17 @@ Wiki commencé sur la base d'un copier-coller de la page [EN] de Matthew Dahlhau
 Pourquoi nous nous intéressons à la météo
 -------------------------
 
+A chaque fois qu’une étude environnementale (confort, conso, ou autre) est faite, elle utilise un « fichier météo » qui permet de plonger l’objet d’étude dans un environnement météorologique. 
+
+Ce fichier dès lors, oriente forcément toutes les hypothèses et surtout les résultats. **Choisir un fichier est sans doute l’hypothèse** qui peut avoir le plus d’impact sur des études. Un fichier qui ne correspond pas au climat actuel pourra faire dire tout autre chose à une étude, surtout maintenant que nous entrons dans l’ère de la performance et souvent même des engagements de performance qui vont avec.
+
+Pour des études au pas horaire (ce qui est bien souvent le cas) il faut avoir 8760 informations (une par heure) qui permettent de lancer les calculs. Par exemple il peut être nécessaire d’avoir 8760 informations de température de l’air ou 8760 informations sur l’ensoleillement, l’humidité….
+Les fichiers météo sont donc un simple tableau de 8760 lignes et autant de colonnes que d’informations nécessaires, par exemple, les fichiers de la RE2020 comportent 9 valeurs allant de la température de l’air à la vitesse du vent.
+
+Ces fichiers caractérisent une météo, une « année » donnée à un endroit précis, parfois cette « année » est issue de moyenne sur plusieurs années (10 ans, 30 ans), parfois c’est des données réelles d’une année spécifique, parfois des données créer de tout pièce. Il donc savoir à quel type de données nous avons à faire, il faut décrire ce fichier météo, le caractériser selon différents indicateurs pertinents pour les études.
+
+Le format un peu standard est **le fichier .epw** qui rassemble 35 informations au pas horaire.
+
 - Conception adaptée et sélection des systèmes de chauffage, de ventilation et de climatisation
 - Dimensionnement des équipements de chauffage, de ventilation et de climatisation
 - Le confort, à l'intérieur comme à l'extérieur
@@ -28,6 +39,7 @@ Les .epw peuvent cacher en réalité **de nombreux formats de fichier météo** 
 - N'importe quelle type de fichier météo peut-être enregistré au format .epw
 
 ![](https://github.com/Alliages/meteo/blob/main/Capture%20d'%C3%A9cran%202024-04-05%20084213.png)
+_extrait d'un .epw_
 
 Design Day Météo
 ------------------
