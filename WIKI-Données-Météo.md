@@ -99,6 +99,7 @@ Outils d'analyse météorologique
 - (Gratuit/Payant) [Ladybug](https://www.ladybug.tools/ladybug.html) Ladybug est un plugin environnemental gratuit et open source pour Grasshopper qui aide les concepteurs à créer une architecture respectueuse de l'environnement. La première étape est l'analyse des données météorologiques.
 - (Gratuit/Payant) [Ladybug - Pollination](https://www.pollination.cloud/apps) maintenant en version en dehors de Rhinoceros3D
 - (Gratuit) [Dragonfly](https://www.ladybug.tools/dragonfly.html) via UWG (voir plus haut) déformation de fichiers climatiques basés sur des données satellitaires, des paramètres de morphologie urbaine ou des scénarios de changements climatiques futurs.
+- (Payant) [ClimateStudio](https://climatestudiodocs.com/docs/siteAnalysis.html), un logiciel d'analyse des performances environnementales rapide et précis pour le secteur de l'architecture, de l'ingénierie et de la construction (AEC).
 - (Gratuit) [DView](https://beopt.nrel.gov/downloadDView) Un outil qui permet de visualiser et d'exécuter des statistiques de base sur les fichiers météorologiques. Développé par le NREL dans le cadre de la bibliothèque BeOpt.
 - (Gratuit) [EnergyPlus - les logiciels auxiliaires](https://energyplus.net/), avec par exemple le Weather Converter program
 - (Gratuit) [DegreeDays](http://www.degreedays.net/) - outil en ligne pour générer des degrés-jours de chauffage et de refroidissement.
@@ -164,6 +165,7 @@ Ateliers, cours et ressources supplémentaires
 -   [Autodesk Climate & Site Analysis Wiki](https://web.archive.org/web/20161119155023/http://sustainabilityworkshop.autodesk.com/buildings/climate-site-analysis) demonstrates a climate analysis. Autodesk Ecotect product is discontinued, so repeating this analysis will require another tool.
 -   Diego Ibarra's [Climate Analysis Workshop slides](https://web.archive.org/web/20140511195223/http://www.gsd.harvard.edu/research/gsdsquare/Publications/ClimateAnalysisWorkshop.pdf)
 -   [comprendre les DJU](https://www.linkedin.com/posts/meunierguillaume_dju-baestiment-teamneutralite-activity-6981114243764862976-vR_e/), post Linkedin de Guillaume Meunier
+-   [Energieplus-lesite.be](https://energieplus-lesite.be/theories/climat8/ensoleillement-d8/), généralités sur l'environnement
 
 
 Contributeurs
