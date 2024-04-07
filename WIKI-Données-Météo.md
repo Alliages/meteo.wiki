@@ -48,10 +48,10 @@ Design Day Météo
 -   ASHRAE 2017 Définitions des conditions de conception au format EnergyPlus (E+) : [Annuel](https://energyplushelp.freshdesk.com/support/solutions/articles/67000709369-2017-annual-design-conditions-definitions-for-all-ashrae-design-condition-locations), [Mensuel](https://energyplushelp.freshdesk.com/support/solutions/articles/67000709378-2017-monthly-design-conditions-definitions-individual-regions-for-all-ashrae-design-condition-locat)
 - Les fichiers .ddy des données de conception ASHRAE 2009 sont distribués avec les données TMY3 pour ce lieu, si elles sont disponibles.
 
-Fiches météo du futur
+Fichiers météo du futur
 --------------------
 
-Le changement climatique évolue suffisamment vite pour que les ensembles de données TMY3 ne soient plus valables pour la modélisation des charges ou de l'énergie dans plusieurs décennies. Le temps futur est prédit en utilisant un modèle de circulation globale (GCM) à fine résolution et en simulant le temps futur.
+Le changement climatique évolue suffisamment vite pour que l'ensemble des données météorologiques ne soient plus valables dans plusieurs décennies et que le confort d'aujourd'hui soit très différent du confort futur. Il devient indispensable de passer d'une moyenne ancienne ou actuelle dans les fichiers .epw à des données futures anticipant les évolutions à venir.
 
 Il existe deux grandes façons de générer des fichiers de prévisions météorologiques. Les approches *Morphing* utilisent un fichier météorologique existant et décalent chaque température horaire d'une valeur (souvent fixe), puis ajustent l'humidité en conséquence. Les approches *probabilistes* utilisent un simulateur météorologique pour générer un ensemble de fichiers météorologiques futurs et choisissent ensuite des fichiers représentatifs de l'ensemble. Les approches probabilistes permettent de comprendre comment le changement climatique influence la durée et la gravité des vagues de chaleur, des sécheresses, des vagues de froid et d'autres phénomènes météorologiques ; il s'agit de l'approche privilégiée.
 
@@ -69,16 +69,20 @@ Il existe deux grandes façons de générer des fichiers de prévisions météor
 Climat urbain et ajustements météorologiques
 ---------------------------------
 
+Comment passer d'un fichier météo souvent à l'extérieur des villes (aéroport ou aérodrome) à un fichier représentant mieux le coeur des villes avec ses îlots de chaleur urbain ?
+
 - (Gratuit) [Urban Weather Generator - UWG](https://urbanmicroclimate.scripts.mit.edu/uwg.php), ancienne version. Également [disponible sur Github](https://github.com/hansukyang/UWG_Matlab) (nécessite Matlab). Mais surtout la dernière version python parfaitement fonctionnelle [UWG Python par Ladybug](https://github.com/ladybug-tools/uwg)
 - (Payant) [Meteonorm intègre l'ICU](https://meteonorm.com/en/changelog#meteonorm-7-3-3) via H2020 climate-fit.city
 
 Sources des fichiers météo
 --------------------
 
+Comment fabriquer des fichiers météo ?
+
 -   (Gratuit) [Ladybug epwmap](https://www.ladybug.tools/epwmap/), une version carte mondiale des données météorologiques librement disponibles, y compris les données d'[EnergyPlus Weather Data](https://energyplus.net/weather)
--   (Gratuit) [OneBuilding.org](http://climate.onebuilding.org/)
--   (€) [MeteoNorm](https://meteonorm.com/en/), Le logiciel de création de fichier météo interpolés qui permet aussi de créer des .epw à partir de données externes
--   (€) [White Box Technologies](http://weather.whiteboxtechnologies.com/)
+-   (Gratuit) [OneBuilding.org](http://climate.onebuilding.org/), Dépôt de données climatiques gratuites pour la simulation de la performance des bâtiments
+-   (€) [MeteoNorm](https://meteonorm.com/en/), LE logiciel de création de fichier météo interpolés qui permet aussi de créer des .epw à partir de données externes
+-   (€) [White Box Technologies](http://weather.whiteboxtechnologies.com/), fournit des outils utiles pour trouver des fichiers météorologiques pour les années typiques et les années historiques
 -   (Gratuit) [InfoClimat](https://www.infoclimat.fr/opendata/), données brut à télécharger avec une API
 -   (Gratuit/€) [Best Free Alternatives to the Wunderground Weather API](https://medium.com/@imdipto/best-free-alternatives-to-the-wunderground-weather-api-21acb22450e6)
 -   (Gratuit) [National Solar Radiation Database](https://nsrdb.nrel.gov/) Source de données météorologiques utilisée par la plupart des outils ci-dessus. Vous devrez générer vos propres fichiers météo à partir des données.
@@ -87,7 +91,7 @@ Sources des fichiers météo
 -   (Gratuit) [Climate Data Store](https://cds.climate.copernicus.eu/), de Copernicus ECMWF
 -   (Gratuit) [ClimateCharts.net](https://climatecharts.net/), Une application permettant de créer des cartes météorologiques pour des lieux du monde entier
 -   (Gratuit) [PVGis](https://re.jrc.ec.europa.eu/pvg_tools/fr/), permet de fabriquer des TMY, (aide par ici)[https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/pvgis-tools/pvgis-typical-meteorological-year-tmy-generator_en]
--   (Gratuit) [Meteostat Developers](https://dev.meteostat.net/), une plateforme ouverte qui fournit un accès gratuit aux données météorologiques et climatiques historiques
+-   (Gratuit) [Meteostat Developers](https://dev.meteostat.net/), une plateforme ouverte (API) qui fournit un accès gratuit aux données météorologiques et climatiques historiques
 
 Outils d'analyse météorologique
 ----------------------
