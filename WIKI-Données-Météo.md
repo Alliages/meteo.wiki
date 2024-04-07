@@ -74,6 +74,7 @@ Sources des fichiers météo
 -   (Gratuit) [La météo et le climat en Open Data](https://meteo.data.gouv.fr/), de Data Gouv Français
 -   (Gratuit) [Climate Data Store](https://cds.climate.copernicus.eu/), de Copernicus ECMWF
 -   (Gratuit) [ClimateCharts.net](https://climatecharts.net/), Une application permettant de créer des cartes météorologiques pour des lieux du monde entier
+-   (Gratuit) [PVGis](https://re.jrc.ec.europa.eu/pvg_tools/fr/), permet de fabriquer des TMY, (aide par ici)[https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/pvgis-tools/pvgis-typical-meteorological-year-tmy-generator_en]
 
 Outils d'analyse météorologique
 ----------------------
@@ -104,6 +105,7 @@ Types d'analyses et de graphiques météorologiques
 - analyse de Mahoney
 - indice universel de confort thermique (UTCI)
 - autonomie thermique
+- DPV, Déficit de Pression de Vapeur de l’air
 
 Rapports et articles pertinents
 -----------------------------
@@ -113,6 +115,9 @@ Rapports et articles pertinents
 -   Drury B. Crawley. 1998. ["Which Weather Data Should You Use for Energy Simulations of Commercial Buildings?"](https://energyplus.net/sites/all/modules/custom/weather/weather_files/whichweatherdatashouldyouuseforenergysimulations.pdf) in ASHRAE Transactions, pp. 498-515, Vol. 104, Pt. 2. Atlanta: ASHRAE.
 -   Wilcox, S., and W. Marion. 2008. Users manual for TMY3 data sets. Technical Report NREL/TP-581-43156. National Renewable Energy Laboratory, Golden, CO. Available at <http://www.nrel.gov/docs/fy08osti/43156.pdf>.
 -   NREL. 2011. National solar radiation database, 1991-2010 update: User's manual. Technical Report NREL/TP-581-41364. National Renewable Energy Laboratory, Golden, CO. Available at [http:// rredc.nrel.gov/solar/old_data/nsrdb/1991-2010/](http://rredc.nrel.gov/solar/old_data/nsrdb/1991-2010/).
+-   [Utilization of Climate Files Predicting Future Weather in Dynamic Building Performance Simulation](https://iopscience.iop.org/article/10.1088/1742-6596/2069/1/012070)
+-   [Assembling Future Weather Files Including Heatwaves for Building Thermal Simulations](https://www.researchgate.net/publication/342686012_A_Methodology_for_Assembling_Future_Weather_Files_Including_Heatwaves_for_Building_Thermal_Simulations_from_the_European_Coordinated_Regional_Downscaling_Experiment_EURO-CORDEX_Climate_Data)
+-   [Méthodologie pour la constitution d'un ensemble restreint de canicules](https://www.researchgate.net/publication/363090907_Methodologie_pour_la_constitution_d%27un_ensemble_restreint_de_canicules_issues_de_projections_climatiques_utilisable_pour_des_simulations_thermiques_dynamiques)
 
 Posts pertinents sur Unmet Hours
 --------------------------
@@ -137,16 +142,17 @@ Conseils pour l'utilisation des données météorologiques
 - Donnez la priorité aux données les plus récentes, puis à l'emplacement le plus proche.
 - Les simulations météorologiques qui contiennent des jours nettement plus extrêmes que les design days peuvent entraîner un sous-dimensionnement de l'équipement et des heures non couvertes.
 - Utilisez les conditions de conception annuelles pour le chauffage et le refroidissement à partir des fichiers .ddy et ajoutez également les conditions de conception mensuelles pour le refroidissement. Ceci est important pour les bâtiments dont le pic de refroidissement est déterminé par le gain de chaleur solaire plutôt que par la température du bulbe sec, se produisant pendant les mois de l'intersaison avec un angle solaire plus faible.
+- L'horizon 2050 n'est peut-être pas le plus pertinent ? : "Le réchauffement est assez semblable pour les différents scénarios sur l’horizon proche (jusqu’en 2040) puis il varie nettement selon le RCP considéré"
 
 Ateliers, cours et ressources supplémentaires
 -----------------------------------------------
 
-
+-   [Climate HD](https://meteofrance.com/climathd), pas tant pour les données que pour la communication grand public
 -   IBPSA USA webinar on [Weather Data for Energy Modeling](https://web.archive.org/web/20180331210429/http://www.formfollowsperformance.com/2016/01/webinar-weather-data-for-energy-modeling/)
 -   [Autodesk Climate & Site Analysis Wiki](https://web.archive.org/web/20161119155023/http://sustainabilityworkshop.autodesk.com/buildings/climate-site-analysis) demonstrates a climate analysis. Autodesk Ecotect product is discontinued, so repeating this analysis will require another tool.
 -   Diego Ibarra's [Climate Analysis Workshop slides](https://web.archive.org/web/20140511195223/http://www.gsd.harvard.edu/research/gsdsquare/Publications/ClimateAnalysisWorkshop.pdf)
 -   [comprendre les DJU](https://www.linkedin.com/posts/meunierguillaume_dju-baestiment-teamneutralite-activity-6981114243764862976-vR_e/), post Linkedin de Guillaume Meunier
--   [Utilization of Climate Files Predicting Future Weather in Dynamic Building Performance Simulation](https://iopscience.iop.org/article/10.1088/1742-6596/2069/1/012070)
+
 
 Contributeurs
 ------------
@@ -154,6 +160,9 @@ Contributeurs
 - Guillaume Meunier
 - Thibault Laconde
 - Jérémy Ranty
+- Lionel du Peloux
+- Pierre Hormière
+- Clément Gaillard
 
 [les créateurs d'origine](https://github.com/mdahlhausen/epwvis/wiki/Weather-Data-Wiki#contributors)
 
