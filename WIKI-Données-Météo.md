@@ -87,6 +87,7 @@ Sources des fichiers météo
 -   (Gratuit) [Climate Data Store](https://cds.climate.copernicus.eu/), de Copernicus ECMWF
 -   (Gratuit) [ClimateCharts.net](https://climatecharts.net/), Une application permettant de créer des cartes météorologiques pour des lieux du monde entier
 -   (Gratuit) [PVGis](https://re.jrc.ec.europa.eu/pvg_tools/fr/), permet de fabriquer des TMY, (aide par ici)[https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/pvgis-tools/pvgis-typical-meteorological-year-tmy-generator_en]
+-   (Gratuit) [Meteostat Developers](https://dev.meteostat.net/), une plateforme ouverte qui fournit un accès gratuit aux données météorologiques et climatiques historiques
 
 Outils d'analyse météorologique
 ----------------------
