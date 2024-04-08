@@ -153,6 +153,7 @@ Ressources de code pertinentes
 -   [Description du format de fichier EPW](https://bigladdersoftware.com/epx/docs/8-9/auxiliary-programs/energyplus-weather-file-epw-data-dictionary.html), tout comprendre du format EPW chez Big Ladder
 -   [pyepw](https://github.com/rbuffat/pyepw) - script python pour l'analyse des fichiers EPW, la version plus légère [Lightweight EPW](https://github.com/building-energy/epw) 
 -   [ladybug parser](https://github.com/ladybug-analysis-tools/ladybug/blob/master/ladybug/epw.py) - script qui traite les fichiers epw en python pour Ladybug
+-  [PVlib](https://pvlib-python.readthedocs.io/en/stable/user_guide/weather_data.html), qui permet de générer des données météos (surtout en lien avec les panneaux photovoltaiques)
 
 Conseils pour l'utilisation des données météorologiques
 ---------------------------
