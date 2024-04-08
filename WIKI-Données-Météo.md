@@ -18,6 +18,7 @@ Ces fichiers caractérisent une météo, une « année » donnée à un endroit 
 
 Le format un peu standard est **le fichier .epw** qui rassemble 35 informations au pas horaire.
 
+En synthèse, on se sert des fichiers météos pour :
 - Conception adaptée et sélection des systèmes de chauffage, de ventilation et de climatisation
 - Dimensionnement des équipements de chauffage, de ventilation et de climatisation
 - Le confort, à l'intérieur comme à l'extérieur
@@ -36,7 +37,7 @@ Les .epw peuvent cacher en réalité **de nombreux formats de fichier météo** 
 - TMY3, TMY5, TMY7, TMY10 (.epw) Fichiers météorologiques de l'année météorologique typique, mais des 3, 5, 7 ou 10 dernières années. Le "3" dans TMY3 a une signification différente dans ce cas. Utile pour la conception à court terme et les estimations d'efficacité énergétique localisées.
 - XMY (.epw) Fichiers météorologiques de l'année météorologique extrême, similaires à TMY mais prenant en compte les conditions météorologiques extrêmes au lieu des conditions météorologiques moyennes ou représentatives. Utile pour les simulations de résilience et pour garantir un fonctionnement sans consommation d'énergie, même lors d'années extrêmes.
 - AMY (.epw) Fichiers météorologiques de l'année météorologique annuelle. Les conditions météorologiques d'une année spécifique, utilisées pour calibrer un modèle énergétique.
-- N'importe quelle type de fichier météo peut-être enregistré au format .epw
+- **N'importe quelle type de fichier météo peut-être enregistré au format .epw**
 
 ![](https://github.com/Alliages/meteo/blob/main/Capture%20d'%C3%A9cran%202024-04-05%20084213.png)
 _extrait d'un .epw_
@@ -51,7 +52,7 @@ Design Day Météo
 Fichiers météo du futur
 --------------------
 
-Le changement climatique évolue suffisamment vite pour que l'ensemble des données météorologiques ne soient plus valables dans plusieurs décennies et que le confort d'aujourd'hui soit très différent du confort futur. Il devient indispensable de passer d'une moyenne ancienne ou actuelle dans les fichiers .epw à des données futures anticipant les évolutions à venir.
+Le changement climatique évolue suffisamment vite pour que l'ensemble des données météorologiques ne soient plus valables dans plusieurs décennies et que le confort d'aujourd'hui soit très différent du confort futur. Il devient indispensable de passer d'une moyenne ancienne ou actuelle dans les fichiers .epw à **des données futures anticipant les évolutions à venir**.
 
 Il existe deux grandes façons de générer des fichiers de prévisions météorologiques. Les approches *Morphing* utilisent un fichier météorologique existant et décalent chaque température horaire d'une valeur (souvent fixe), puis ajustent l'humidité en conséquence. Les approches *probabilistes* utilisent un simulateur météorologique pour générer un ensemble de fichiers météorologiques futurs et choisissent ensuite des fichiers représentatifs de l'ensemble. Les approches probabilistes permettent de comprendre comment le changement climatique influence la durée et la gravité des vagues de chaleur, des sécheresses, des vagues de froid et d'autres phénomènes météorologiques ; il s'agit de l'approche privilégiée.
 
@@ -60,7 +61,7 @@ Il existe deux grandes façons de générer des fichiers de prévisions météor
 - (Gratuit) [CCWorldWeatherGen](http://www.energy.soton.ac.uk/ccworldweathergen/) Le générateur de fichiers météorologiques mondiaux sur les changements climatiques (CCWorldWeatherGen) vous permet de générer des fichiers météorologiques sur les changements climatiques pour des sites du monde entier, prêts à être utilisés dans des programmes de simulation des performances des bâtiments.
 - (Gratuit, données uniquement*) [NARCCAP](http://www.narccap.ucar.edu/) Données météorologiques futures pour différents scénarios climatiques uniquement États-Unis, Canada et nord du Mexique. Nécessité de traduire en format .epw.
 -  (gratuit) [epwshiftr](https://ideas-lab-nus.github.io/epwshiftr/), script en language R qui permet de créer les futurs fichiers météo EnergyPlus en utilisant les données CMIP6
-- (Payant) [Meteonorm](https://meteonorm.com/en/), un logiciel complet qui combine des sources de station météo et des modèles de calcul pour interpoler des fichiers météo. Il comprend trois scénarios du GIEC et permet des projections jusqu'en 2100.
+- (Payant) [Meteonorm](https://meteonorm.com/en/), un logiciel très complet qui combine des sources de station météo et des modèles de calcul pour interpoler des fichiers météo. Il comprend trois scénarios du GIEC et permet des projections jusqu'en 2100.
 - (gratuit) [Future Weather Generator](https://future-weather-generator.adai.pt/), est une application Java destinée aux chercheurs et aux professionnels de la conception de bâtiments. L'application transforme les fichiers .epw, en fonction des futurs scénarios de changement climatique.
 - (gratuit et payant) [DRIAS](https://www.drias-climat.fr/), permet de fournir des sources de données (pas des .epw) sur la météo futur en France
 - (gratuit, tuto) [Tuto : évaluer le besoin en climatisation avec un réchauffement de 4°C (ou comment réaliser des projections climatiques “TRACC”)](https://callendar.medium.com/tuto-r%C3%A9aliser-des-projections-climatique-pour-le-sc%C3%A9nario-4-c-du-plan-national-dadaptation-6529ab3d6522) par Callendar
@@ -69,7 +70,7 @@ Il existe deux grandes façons de générer des fichiers de prévisions météor
 Climat urbain et ajustements météorologiques
 ---------------------------------
 
-Comment passer d'un fichier météo souvent à l'extérieur des villes (aéroport ou aérodrome) à un fichier représentant mieux le coeur des villes avec ses îlots de chaleur urbain ?
+Comment passer d'un fichier météo, souvent à l'extérieur des villes (aéroport ou aérodrome) à un fichier représentant mieux le coeur des villes avec ses îlots de chaleur urbain (ICU) ?
 
 - (Gratuit) [Urban Weather Generator - UWG](https://urbanmicroclimate.scripts.mit.edu/uwg.php), ancienne version. Également [disponible sur Github](https://github.com/hansukyang/UWG_Matlab) (nécessite Matlab). Mais surtout la dernière version python parfaitement fonctionnelle [UWG Python par Ladybug](https://github.com/ladybug-tools/uwg)
 - (Payant) [Meteonorm intègre l'ICU](https://meteonorm.com/en/changelog#meteonorm-7-3-3) via H2020 climate-fit.city
