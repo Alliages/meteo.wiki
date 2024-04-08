@@ -92,6 +92,7 @@ Comment fabriquer des fichiers météo ?
 -   (Gratuit) [ClimateCharts.net](https://climatecharts.net/), Une application permettant de créer des cartes météorologiques pour des lieux du monde entier
 -   (Gratuit) [PVGis](https://re.jrc.ec.europa.eu/pvg_tools/fr/), permet de fabriquer des TMY, (aide par ici)[https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/pvgis-tools/pvgis-typical-meteorological-year-tmy-generator_en]
 -   (Gratuit) [Meteostat Developers](https://dev.meteostat.net/), une plateforme ouverte (API) qui fournit un accès gratuit aux données météorologiques et climatiques historiques
+-   (Gratuit) [Shiny Weather Data](https://shinyweatherdata.com/), jeu de données de la réanalyse ERA5 fournit des estimations horaires d'un grand nombre de variables climatiques
 
 Outils d'analyse météorologique
 ----------------------
@@ -150,8 +151,8 @@ Ressources de code pertinentes
 -----------------------
 
 -   [Description du format de fichier EPW](https://bigladdersoftware.com/epx/docs/8-9/auxiliary-programs/energyplus-weather-file-epw-data-dictionary.html), tout comprendre du format EPW chez Big Ladder
--   [pyepw](https://github.com/rbuffat/pyepw) - python script for parsing EPW files, la version plus légère [Lightweight EPW](https://github.com/building-energy/epw) 
--   [ladybug parser](https://github.com/ladybug-analysis-tools/ladybug/blob/master/ladybug/epw.py) - script that processes epw files in python for Ladybug
+-   [pyepw](https://github.com/rbuffat/pyepw) - script python pour l'analyse des fichiers EPW, la version plus légère [Lightweight EPW](https://github.com/building-energy/epw) 
+-   [ladybug parser](https://github.com/ladybug-analysis-tools/ladybug/blob/master/ladybug/epw.py) - script qui traite les fichiers epw en python pour Ladybug
 
 Conseils pour l'utilisation des données météorologiques
 ---------------------------
