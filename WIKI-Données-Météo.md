@@ -99,8 +99,9 @@ Outils d'analyse météorologique
 ----------------------
 
 - (Gratuit) [epwvis](https://mdahlhausen.github.io/epwvis/) Outil de visualisation et d'analyse des fichiers .epw.
-- (Gratuit) [CBE Clima Tool](https://cbe.berkeley.edu/research/clima-tool/), Une application en ligne d'analyse et de visualisation du climat.
+- (Gratuit) [CBE Clima Tool](https://cbe.berkeley.edu/research/clima-tool/), Une application en ligne d'analyse et de visualisation du climat
 - (Gratuit) [Andrew Marsh Software](https://andrewmarsh.com/software/), une serie d'outils en ligne pour regarder le climat (mais pas que)
+- (Gratuit) [Excel pour EPW](https://docs.google.com/spreadsheets/d/12pb6s07p5Q084TZhsMbfmGp6d-lSirnp/edit?usp=drive_link&ouid=114621788229724270359&rtpof=true&sd=true), fichier excel pre-formaté pour analyser directement un .epw en faisant un copier-coller des valeurs
 - (Gratuit) [WeatherSpark](https://weatherspark.com/) Merveilleux site de résumés climatiques graphiques et textuels.
 - (Gratuit) [ClimaPlus](http://climaplusbeta.com/) Un outil de conception préliminaire avec des graphiques des conditions extérieures et intérieures pour les bâtiments à ventilation naturelle et à mode mixte.
 - (Gratuit/Payant) [Ladybug](https://www.ladybug.tools/ladybug.html) Ladybug est un plugin environnemental gratuit et open source pour Grasshopper qui aide les concepteurs à créer une architecture respectueuse de l'environnement. La première étape est l'analyse des données météorologiques.
