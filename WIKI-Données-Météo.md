@@ -14,7 +14,7 @@ Ce fichier dès lors, oriente forcément toutes les hypothèses et surtout les r
 Pour des études au pas horaire (ce qui est bien souvent le cas) il faut avoir 8760 informations (une par heure) qui permettent de lancer les calculs. Par exemple il peut être nécessaire d’avoir 8760 informations de température de l’air ou 8760 informations sur l’ensoleillement, l’humidité….
 Les fichiers météo sont donc un simple tableau de 8760 lignes et autant de colonnes que d’informations nécessaires, par exemple, les fichiers de la RE2020 comportent 9 valeurs allant de la température de l’air à la vitesse du vent.
 
-Ces fichiers caractérisent une météo, une « année » donnée à un endroit précis, parfois cette « année » est issue de moyenne sur plusieurs années (10 ans, 30 ans), parfois c’est des données réelles d’une année spécifique, parfois des données créer de tout pièce. Il donc savoir à quel type de données nous avons à faire, il faut décrire ce fichier météo, le caractériser selon différents indicateurs pertinents pour les études.
+Ces fichiers caractérisent une météo, une « année » donnée à un endroit précis, parfois cette « année » est issue de moyenne sur plusieurs années (10 ans, 30 ans), parfois c’est des données réelles d’une année spécifique, parfois des données créées de toutes pièces. Il donc savoir à quel type de données nous avons à faire, il faut décrire ce fichier météo, le caractériser selon différents indicateurs pertinents pour les études.
 
 Le format un peu standard est **le fichier .epw** qui rassemble 35 informations au pas horaire.
 
@@ -61,7 +61,7 @@ Il existe deux grandes façons de générer des fichiers de prévisions météor
 - (Gratuit) [CCWorldWeatherGen](http://www.energy.soton.ac.uk/ccworldweathergen/) Le générateur de fichiers météorologiques mondiaux sur les changements climatiques (CCWorldWeatherGen) vous permet de générer des fichiers météorologiques sur les changements climatiques pour des sites du monde entier, prêts à être utilisés dans des programmes de simulation des performances des bâtiments.
 - (Gratuit, données uniquement*) [NARCCAP](http://www.narccap.ucar.edu/) Données météorologiques futures pour différents scénarios climatiques uniquement États-Unis, Canada et nord du Mexique. Nécessité de traduire en format .epw.
 -  (gratuit) [epwshiftr](https://ideas-lab-nus.github.io/epwshiftr/), script en language R qui permet de créer les futurs fichiers météo EnergyPlus en utilisant les données CMIP6
-- (Payant) [Meteonorm](https://meteonorm.com/en/), un logiciel très complet qui combine des sources de station météo et des modèles de calcul pour interpoler des fichiers météo. Il comprend trois scénarios du GIEC et permet des projections jusqu'en 2100.
+- ($) [Meteonorm](https://meteonorm.com/en/), un logiciel très complet qui combine des sources de station météo et des modèles de calcul pour interpoler des fichiers météo. Il comprend trois scénarios du GIEC et permet des projections jusqu'en 2100.
 - (gratuit) [Future Weather Generator](https://future-weather-generator.adai.pt/), est une application Java destinée aux chercheurs et aux professionnels de la conception de bâtiments. L'application transforme les fichiers .epw, en fonction des futurs scénarios de changement climatique.
 - (gratuit et payant) [DRIAS](https://www.drias-climat.fr/), permet de fournir des sources de données (pas des .epw) sur la météo futur en France
 - (gratuit, tuto) [Tuto : évaluer le besoin en climatisation avec un réchauffement de 4°C (ou comment réaliser des projections climatiques “TRACC”)](https://callendar.medium.com/tuto-r%C3%A9aliser-des-projections-climatique-pour-le-sc%C3%A9nario-4-c-du-plan-national-dadaptation-6529ab3d6522) par Callendar
@@ -73,7 +73,7 @@ Climat urbain et ajustements météorologiques
 Comment passer d'un fichier météo, souvent à l'extérieur des villes (aéroport ou aérodrome) à un fichier représentant mieux le coeur des villes avec ses îlots de chaleur urbain (ICU) ?
 
 - (Gratuit) [Urban Weather Generator - UWG](https://urbanmicroclimate.scripts.mit.edu/uwg.php), ancienne version. Également [disponible sur Github](https://github.com/hansukyang/UWG_Matlab) (nécessite Matlab). Mais surtout la dernière version python parfaitement fonctionnelle [UWG Python par Ladybug](https://github.com/ladybug-tools/uwg)
-- (Payant) [Meteonorm intègre l'ICU](https://meteonorm.com/en/changelog#meteonorm-7-3-3) via H2020 climate-fit.city
+- ($) [Meteonorm intègre l'ICU](https://meteonorm.com/en/changelog#meteonorm-7-3-3) via H2020 climate-fit.city
 
 Sources des fichiers météo
 --------------------
@@ -152,7 +152,7 @@ Posts pertinents sur Unmet Hours
 Ressources de code pertinentes
 -----------------------
 
--   [Description du format de fichier EPW](https://bigladdersoftware.com/epx/docs/8-9/auxiliary-programs/energyplus-weather-file-epw-data-dictionary.html), tout comprendre du format EPW chez Big Ladder
+-   [**Description du format de fichier EPW**](https://bigladdersoftware.com/epx/docs/8-9/auxiliary-programs/energyplus-weather-file-epw-data-dictionary.html), tout comprendre du format EPW chez Big Ladder
 -   [pyepw](https://github.com/rbuffat/pyepw) - script python pour l'analyse des fichiers EPW, la version plus légère [Lightweight EPW](https://github.com/building-energy/epw) 
 -   [ladybug parser](https://github.com/ladybug-analysis-tools/ladybug/blob/master/ladybug/epw.py) - script qui traite les fichiers epw en python pour Ladybug
 -  [PVlib](https://pvlib-python.readthedocs.io/en/stable/user_guide/weather_data.html), qui permet de générer des données météos (surtout en lien avec les panneaux photovoltaiques)
@@ -160,7 +160,8 @@ Ressources de code pertinentes
 Conseils pour l'utilisation des données météorologiques
 ---------------------------
 
-- Il faut toujours le tracer pour s'assurer que les données sont propres. Il existe des problèmes connus avec les fichiers TMY3, par exemple Minneapolis.
+- Il faut toujours bien décrire le fichier utilisé avec des indicateurs (DJU, NH28, °C moyenne mensuelle, année, outil ou scénario)
+- Il faut toujours tracer le fichier météo pour s'assurer que les données sont propres. Il existe des problèmes connus avec les fichiers TMY3, par exemple Minneapolis.
 - Donnez la priorité aux données les plus récentes, puis à l'emplacement le plus proche.
 - Les simulations météorologiques qui contiennent des jours nettement plus extrêmes que les design days peuvent entraîner un sous-dimensionnement de l'équipement et des heures non couvertes.
 - Utilisez les conditions de conception annuelles pour le chauffage et le refroidissement à partir des fichiers .ddy et ajoutez également les conditions de conception mensuelles pour le refroidissement. Ceci est important pour les bâtiments dont le pic de refroidissement est déterminé par le gain de chaleur solaire plutôt que par la température du bulbe sec, se produisant pendant les mois de l'intersaison avec un angle solaire plus faible.
@@ -187,7 +188,7 @@ Contributeurs
 - Pierre Hormière
 - Clément Gaillard
 
-[les créateurs d'origine](https://github.com/mdahlhausen/epwvis/wiki/Weather-Data-Wiki#contributors)
+[les contributeurs d'origine](https://github.com/mdahlhausen/epwvis/wiki/Weather-Data-Wiki#contributors)
 
 -   Matthew Dahlhausen
 -   Stefan Gracik
