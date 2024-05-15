@@ -176,7 +176,10 @@ Ateliers, cours et ressources supplémentaires
 -   Diego Ibarra's [Climate Analysis Workshop slides](https://web.archive.org/web/20140511195223/http://www.gsd.harvard.edu/research/gsdsquare/Publications/ClimateAnalysisWorkshop.pdf)
 -   [comprendre les DJU](https://www.linkedin.com/posts/meunierguillaume_dju-baestiment-teamneutralite-activity-6981114243764862976-vR_e/), post Linkedin de Guillaume Meunier
 -   [Energieplus-lesite.be](https://energieplus-lesite.be/theories/climat8/ensoleillement-d8/), généralités sur l'environnement
+-   [Une cartographie à l'échelle de la France](https://www.linkedin.com/posts/meunierguillaume_teamneutralite-teamarchi-activity-7196373734318907392-jw30?utm_source=share&utm_medium=member_desktop), post Linkedin de Guillaume Meunier
+-   [Un peu de géographie Française](http://pluiesextremes.meteo.fr/france-metropole/Un-peu-de-geographie.html)
 
+![](https://github.com/Alliages/meteo/blob/main/carte_bioclimatique_GM.jpg)
 
 Contributeurs
 ------------
