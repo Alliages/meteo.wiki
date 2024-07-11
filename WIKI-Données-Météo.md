@@ -192,7 +192,7 @@ Ateliers, cours et ressources supplémentaires
 Contributeurs
 ------------
 
-- Guillaume Meunier
+- [Guillaume Meunier](https://guillaume-meunier.fr/)
 - Thibault Laconde
 - Jérémy Ranty
 - Lionel du Peloux
