@@ -144,6 +144,7 @@ Rapports et articles pertinents
 -   [Méthodologie pour la constitution d'un ensemble restreint de canicules](https://www.researchgate.net/publication/363090907_Methodologie_pour_la_constitution_d%27un_ensemble_restreint_de_canicules_issues_de_projections_climatiques_utilisable_pour_des_simulations_thermiques_dynamiques)
 -   [La publication "Typical and extreme weather datasets for studying the resilience of buildings to climate change and heatwaves"](https://www.nature.com/articles/s41597-024-03319-8), avec code libre pour dupliquer la méthode
 -   [Projections climatiques en France métropolitaine : quel jeu de données utiliser dans les analyses de risques climatiques ?](https://www.carbone4.com/publication-adaptation-donnees-climatiques)
+- [Confort d’été au sein des bâtiments en conception : billets sur le positionnement d’EODD ingénieurs conseils](https://www.eodd.fr/rd-innovation-confort-dete-au-sein-des-batiments-en-conception-billets-sur-le-positionnement-deodd-ingenieurs-conseils/), les 2 premiers billets sur les fichiers météos
 
 Traduire et analyser :
 
