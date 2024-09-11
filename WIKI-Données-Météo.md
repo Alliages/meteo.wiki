@@ -69,6 +69,12 @@ Attention, les fichiers météo du futur sont la plupart du temps des fichiers m
 - (gratuit, tuto) [Tuto : évaluer le besoin en climatisation avec un réchauffement de 4°C (ou comment réaliser des projections climatiques “TRACC”)](https://callendar.medium.com/tuto-r%C3%A9aliser-des-projections-climatique-pour-le-sc%C3%A9nario-4-c-du-plan-national-dadaptation-6529ab3d6522) par Callendar
 - (gratuit) [Projections du PNACC3](https://pnacc3.climint.com/), Cette application de Callendar permet d'extraire simplement les projections climatiques de référence du prochain Plan National d'Adaptation au Changement Climatique pour n'importe quel lieu en France métropolitaine et de donner des chiffres clés
 
+Vous pouvez aussi, mais c'est **scientifiquement moins fiable**, faire de l'analogie climatique en utilisant une autre ville pour décrire le climat futur de la ville étudiée. Aussi appelé décalage ou migration ou translation climatique c’est le fait de décrire une météo à un endroit donnée (par exemple une vague de chaleur) par une analogie dans un autre endroit. C'est faire une étude avec le nord de l'espagne pour la ville de Paris.
+- [Climate Comparer](https://climatecomparer.climint.com/) de Callendar
+- [Climate Analogues](https://climate-analogues.climate.copernicus.eu/) de Copernicus
+- [Climate feel like](https://fitzlab.shinyapps.io/cityapp/) de [Matt Fitzpatrick](https://www.umces.edu/matt-fitzpatrick)
+
+
 Climat urbain et ajustements météorologiques
 ---------------------------------
 
