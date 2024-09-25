@@ -107,6 +107,8 @@ Comment fabriquer des fichiers météo ?
 Outils d'analyse météorologique
 ----------------------
 
+Liste d'outils pour "regarder" les fichiers météo, les comparer trouver les indicateurs...
+
 - (Gratuit) [epwvis](https://mdahlhausen.github.io/epwvis/) Outil de visualisation et d'analyse des fichiers .epw.
 - (Gratuit) [CBE Clima Tool](https://cbe.berkeley.edu/research/clima-tool/), Une application en ligne d'analyse et de visualisation du climat
 - (Gratuit) [Andrew Marsh Software](https://andrewmarsh.com/software/), une serie d'outils en ligne pour regarder le climat (mais pas que)
@@ -157,7 +159,7 @@ Traduire et analyser :
 The urban heat island effect could be added to the weather datasets by using offline urban canopy tools like the Urban Weather Generator (UWG)[79](https://www.nature.com/articles/s41597-024-03319-8#ref-CR79),[80](https://www.nature.com/articles/s41597-024-03319-8#ref-CR80), the Surface Urban Energy and Water Balance Scheme (SUEWS)[81](https://www.nature.com/articles/s41597-024-03319-8#ref-CR81) module of the Urban Multi-scale Environmental Predictor (UMEP) GIS tool, or other similar urban canopy models[82](https://www.nature.com/articles/s41597-024-03319-8#ref-CR82). Urban canopy models can also be coupled with mesoscale models such as the Weather Research and Forecasting (WRF) Model[83](https://www.nature.com/articles/s41597-024-03319-8#ref-CR83),[84](https://www.nature.com/articles/s41597-024-03319-8#ref-CR84) or the Global Environmental Multi-scale (GEM) Model[85](https://www.nature.com/articles/s41597-024-03319-8#ref-CR85) for a better consideration of the urban boundary layer conditions[86](https://www.nature.com/articles/s41597-024-03319-8#ref-CR86). The UWG is an easy-to-use, computational inexpensive tool that directly outputs urban weather files. However, it assumes that the city’s urban fabric is homogeneous and that the city is surrounded by rural areas. This can make its results inaccurate for coastal cities or inhomogeneous urban fabrics[87](https://www.nature.com/articles/s41597-024-03319-8#ref-CR87),[88](https://www.nature.com/articles/s41597-024-03319-8#ref-CR88). UWG accuracy may also be limited by the simplified ways in which it calculates latent heat balance flux and urban canyon wind speed[80](https://www.nature.com/articles/s41597-024-03319-8#ref-CR80). Recently, new stand-alone UCM models have been developed that overcome some of the UWG limitations, such as the Stand-alone Urban Energy/Climate Model (SUECM)[89](https://www.nature.com/articles/s41597-024-03319-8#ref-CR89). City Fast Fluid Dynamics (CityFFD)[90](https://www.nature.com/articles/s41597-024-03319-8#ref-CR90) and the Vertical-city Weather Generator (VCWG)[91](https://www.nature.com/articles/s41597-024-03319-8#ref-CR91). Machine learning techniques were also used to interpolate weather data spatially[92](https://www.nature.com/articles/s41597-024-03319-8#ref-CR92),[93](https://www.nature.com/articles/s41597-024-03319-8#ref-CR93),[94](https://www.nature.com/articles/s41597-024-03319-8#ref-CR94).
 
 
-Posts pertinents sur Unmet Hours
+Posts pertinents sur Unmet Hours (en anglais, liste à mettre à jour)
 --------------------------
 
 -   [12-month load calculation in EnergyPlus](https://unmethours.com/question/16146/12-month-load-calculation-in-energyplus/)
