@@ -175,6 +175,7 @@ Ressources de code pertinentes
 -   [pyepw](https://github.com/rbuffat/pyepw) - script python pour l'analyse des fichiers EPW, la version plus légère [Lightweight EPW](https://github.com/building-energy/epw) 
 -   [ladybug parser](https://github.com/ladybug-analysis-tools/ladybug/blob/master/ladybug/epw.py) - script qui traite les fichiers epw en python pour Ladybug
 -  [PVlib](https://pvlib-python.readthedocs.io/en/stable/user_guide/weather_data.html), qui permet de générer des données météos (surtout en lien avec les panneaux photovoltaiques)
+-  [Meteostat](https://dev.meteostat.net/), fournit un accès gratuit aux données météorologiques et climatiques historiques
 
 Conseils pour l'utilisation des données météorologiques
 ---------------------------
