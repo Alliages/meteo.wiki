@@ -153,6 +153,8 @@ Rapports et articles pertinents
 -   [La publication "Typical and extreme weather datasets for studying the resilience of buildings to climate change and heatwaves"](https://www.nature.com/articles/s41597-024-03319-8), avec code libre pour dupliquer la méthode
 -   [Projections climatiques en France métropolitaine : quel jeu de données utiliser dans les analyses de risques climatiques ?](https://www.carbone4.com/publication-adaptation-donnees-climatiques)
 - [Confort d’été au sein des bâtiments en conception : billets sur le positionnement d’EODD ingénieurs conseils](https://www.eodd.fr/rd-innovation-confort-dete-au-sein-des-batiments-en-conception-billets-sur-le-positionnement-deodd-ingenieurs-conseils/), les 2 premiers billets sur les fichiers météos
+- [Climat et météorologie par Hypercube d'AREP](https://lhypercube.arep.fr/thematiques/donnees_climatiques/donnees_clim/), sur les sources de données météorologiques historiques, leurs origines, ainsi que les données météorologiques prospectives
+- [Callendar Tuto](https://callendar.medium.com/tuto-r%C3%A9aliser-des-projections-climatique-pour-le-sc%C3%A9nario-4-c-du-plan-national-dadaptation-6529ab3d6522) : évaluer le besoin en climatisation avec un réchauffement de 4°C (ou comment réaliser des projections climatiques “TRACC”)
 
 Traduire et analyser :
 
@@ -198,6 +200,8 @@ Ateliers, cours et ressources supplémentaires
 -   [Energieplus-lesite.be](https://energieplus-lesite.be/theories/climat8/ensoleillement-d8/), généralités sur l'environnement
 -   [Une cartographie à l'échelle de la France](https://www.linkedin.com/posts/meunierguillaume_teamneutralite-teamarchi-activity-7196373734318907392-jw30?utm_source=share&utm_medium=member_desktop), post Linkedin de Guillaume Meunier
 -   [Un peu de géographie Française](http://pluiesextremes.meteo.fr/france-metropole/Un-peu-de-geographie.html), explication par Météo-France des microclimats Français
+-   [les tutos de Callendar](https://callendar.medium.com/)
+-   [Hypercube AREP](https://lhypercube.arep.fr/thematiques/donnees_climatiques/donnees_clim/)
 
 ![](https://github.com/Alliages/meteo/blob/main/carte_bioclimatique_GM.jpg)
 
