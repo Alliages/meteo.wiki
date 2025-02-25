@@ -179,6 +179,7 @@ Ressources de code pertinentes
 -   [ladybug parser](https://github.com/ladybug-analysis-tools/ladybug/blob/master/ladybug/epw.py) - script qui traite les fichiers epw en python pour Ladybug
 -  [PVlib](https://pvlib-python.readthedocs.io/en/stable/user_guide/weather_data.html), qui permet de générer des données météos (surtout en lien avec les panneaux photovoltaiques)
 -  [Meteostat](https://dev.meteostat.net/), fournit un accès gratuit aux données météorologiques et climatiques historiques
+-  [pyThermalComfort](https://pythermalcomfort.readthedocs.io/en/latest/), paquet Python très complet (voir fonctions utilitaires). C'est une boîte à outils complète permettant de calculer les indices de confort thermique, les mesures de stress dû à la chaleur et au froid, et les réponses thermophysiologiques.
 
 Conseils pour l'utilisation des données météorologiques
 ---------------------------
