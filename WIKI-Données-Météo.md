@@ -65,6 +65,7 @@ Attention, les fichiers météo du futur sont la plupart du temps des fichiers m
 -  (gratuit) [Climate.Onebuidling](https://climate.onebuilding.org/sources/default.html) a quelques fichiers futurs en téléchargement, Brésil, Canada et Ireland à date (fin 2024)
 -  (gratuit) [epwshiftr](https://ideas-lab-nus.github.io/epwshiftr/), script en language R qui permet de créer les futurs fichiers météo EnergyPlus en utilisant les données CMIP6
 - ($) [Meteonorm](https://meteonorm.com/en/), un logiciel très complet qui combine des sources de station météo et des modèles de calcul pour interpoler des fichiers météo. Il comprend trois scénarios du GIEC et permet des projections jusqu'en 2100.
+- [utilisation de Meteonorm](https://www.manifeste-batiment-durable.fr/?STD-donnees-climatiques), une méthode pour créer des fichiers météonorm par un [collectif d'ingénieurs dans un manifeste](https://www.manifeste-batiment-durable.fr/)
 - (gratuit) [Future Weather Generator](https://future-weather-generator.adai.pt/), est une application Java destinée aux chercheurs et aux professionnels de la conception de bâtiments. L'application transforme les fichiers .epw, en fonction des futurs scénarios de changement climatique.
 - (gratuit et payant) [DRIAS](https://www.drias-climat.fr/), permet de fournir des sources de données (pas des .epw) sur la météo futur en France
 - (gratuit, tuto) [Tuto : évaluer le besoin en climatisation avec un réchauffement de 4°C (ou comment réaliser des projections climatiques “TRACC”)](https://callendar.medium.com/tuto-r%C3%A9aliser-des-projections-climatique-pour-le-sc%C3%A9nario-4-c-du-plan-national-dadaptation-6529ab3d6522) par Callendar
@@ -92,6 +93,7 @@ Comment fabriquer des fichiers météo ?
 -   (Gratuit) [Ladybug epwmap](https://www.ladybug.tools/epwmap/), une version carte mondiale des données météorologiques librement disponibles, y compris les données d'[EnergyPlus Weather Data](https://energyplus.net/weather)
 -   (Gratuit) [OneBuilding.org](http://climate.onebuilding.org/), Dépôt de données climatiques gratuites pour la simulation de la performance des bâtiments
 -   (€) [MeteoNorm](https://meteonorm.com/en/), LE logiciel de création de fichier météo interpolés qui permet aussi de créer des .epw à partir de données externes
+-       [utilisation de Meteonorm](https://www.manifeste-batiment-durable.fr/?STD-donnees-climatiques), une méthode pour créer des fichiers météonorm par un [collectif d'ingénieurs dans un manifeste](https://www.manifeste-batiment-durable.fr/)
 -   (€) [White Box Technologies](http://weather.whiteboxtechnologies.com/), fournit des outils utiles pour trouver des fichiers météorologiques pour les années typiques et les années historiques
 -   (Gratuit) [InfoClimat](https://www.infoclimat.fr/opendata/), données brut à télécharger avec une API
 -   (Gratuit/€) [Best Free Alternatives to the Wunderground Weather API](https://medium.com/@imdipto/best-free-alternatives-to-the-wunderground-weather-api-21acb22450e6)
@@ -184,7 +186,7 @@ Ressources de code pertinentes
 Conseils pour l'utilisation des données météorologiques
 ---------------------------
 
-- Il faut toujours bien décrire le fichier utilisé avec des indicateurs (DJU, NH28, °C moyenne mensuelle, année, outil ou scénario)
+- Il faut toujours bien décrire le fichier utilisé avec des indicateurs (DJU, NH28, °C moyenne mensuelle, année, outil ou scénario, version météonorm...) et garder l'historique de sa fabrication
 - Il faut toujours tracer le fichier météo pour s'assurer que les données sont propres. Il existe des problèmes connus avec les fichiers TMY3, par exemple Minneapolis.
 - Donnez la priorité aux données les plus récentes, puis à l'emplacement le plus proche.
 - Les simulations météorologiques qui contiennent des jours nettement plus extrêmes que les design days peuvent entraîner un sous-dimensionnement de l'équipement et des heures non couvertes.
@@ -204,6 +206,7 @@ Ateliers, cours et ressources supplémentaires
 -   [Un peu de géographie Française](http://pluiesextremes.meteo.fr/france-metropole/Un-peu-de-geographie.html), explication par Météo-France des microclimats Français
 -   [les tutos de Callendar](https://callendar.medium.com/)
 -   [Hypercube AREP](https://lhypercube.arep.fr/thematiques/donnees_climatiques/donnees_clim/)
+-   [Manifeste pour l’adaptation systématique du bâti aux vagues de chaleur](https://www.manifeste-batiment-durable.fr/), 7 bureaux d'études qui abordent le sujet
 
 ![](https://github.com/Alliages/meteo/blob/main/carte_bioclimatique_GM.jpg)
 
