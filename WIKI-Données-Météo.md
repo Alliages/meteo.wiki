@@ -116,6 +116,7 @@ Liste d'outils pour "regarder" les fichiers météo, les comparer trouver les in
 
 - (Gratuit) [epwvis](https://mdahlhausen.github.io/epwvis/) Outil de visualisation et d'analyse des fichiers .epw.
 - (Gratuit) [CBE Clima Tool](https://cbe.berkeley.edu/research/clima-tool/), Une application en ligne d'analyse et de visualisation du climat
+- (Gratuit) [Comparaison et analyse de fichiers météo : EPW INSIGHTS](https://ehsan-rostami.github.io/epw-insights/)
 - (Gratuit) [Andrew Marsh Software](https://andrewmarsh.com/software/), une serie d'outils en ligne pour regarder le climat (mais pas que)
 - (Gratuit) [Excel pour EPW](https://docs.google.com/spreadsheets/d/12pb6s07p5Q084TZhsMbfmGp6d-lSirnp/edit?usp=drive_link&ouid=114621788229724270359&rtpof=true&sd=true), fichier excel pre-formaté pour analyser directement un .epw en faisant un copier-coller des valeurs
 - (Gratuit) [WeatherSpark](https://weatherspark.com/) Merveilleux site de résumés climatiques graphiques et textuels.
