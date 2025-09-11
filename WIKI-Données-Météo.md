@@ -14,9 +14,11 @@ Ce fichier dès lors, oriente forcément toutes les hypothèses et surtout les r
 Pour des études au pas horaire (ce qui est bien souvent le cas) il faut avoir 8760 informations (une par heure) qui permettent de lancer les calculs. Par exemple il peut être nécessaire d’avoir 8760 informations de température de l’air ou 8760 informations sur l’ensoleillement, l’humidité….
 Les fichiers météo sont donc un simple tableau de 8760 lignes et autant de colonnes que d’informations nécessaires, par exemple, les fichiers de la RE2020 comportent 9 valeurs allant de la température de l’air à la vitesse du vent.
 
-Ces fichiers caractérisent une météo, une « année » donnée à un endroit précis, parfois cette « année » est issue de moyenne sur plusieurs années (10 ans, 30 ans), parfois c’est des données réelles d’une année spécifique, parfois des données créées de toutes pièces. Il donc savoir à quel type de données nous avons à faire, il faut décrire ce fichier météo, le caractériser selon différents indicateurs pertinents pour les études.
+Ces fichiers caractérisent une météo, une « année » donnée à un endroit précis, parfois cette « année » est issue de moyenne sur plusieurs années (10 ans, 30 ans), parfois des données créées de toutes pièces, qui peuvent projeter le futur, parfois c'est un mélange de tout ça. Il faut donc savoir à quel type de données nous avons à faire, il faut décrire ce fichier météo, le caractériser selon différents indicateurs pertinents pour les études. Par exemple dans le cadre de la RE2020, le fichier météo utilisé représente une région entière en étant basé sur une localisation précise. Il y a en réalité 2 fichiers utilisés. Un premier fichier représente une année moyenne sur la base de fichiers annuels des données mesurées par Météo-France sur la période de janvier 2000 à décembre 2018 et il sert pour les consommation. Par contre pour l'inconfort (le DH) le calcul est fait avec le même fichier météo mais avec l’insertion d’une séquence caniculaire.
 
-Le format un peu standard est **le fichier .epw** qui rassemble 35 informations au pas horaire.
+![](https://github.com/Alliages/meteo/blob/main/Capture%20d'%C3%A9cran%202025-09-11%20132903.png)
+
+Le format un peu standard est **le fichier .epw** qui rassemble 35 informations au pas horaire et qui peut se lire avec un simple éditeur de texte (notepad) ou excel.
 
 En synthèse, on se sert des fichiers météos pour :
 - Conception adaptée et sélection des systèmes de chauffage, de ventilation et de climatisation
@@ -25,6 +27,8 @@ En synthèse, on se sert des fichiers météos pour :
 - Prise en compte du changement climatique et des conditions météorologiques futures
 - Prise en compte des environnements urbains
 - Conception pour la résilience
+
+Il est primordial de comprendre ce qu'il y a dans les fichiers météo utilisés.
 
 Types de fichiers météorologiques
 ----------------------
@@ -99,15 +103,16 @@ Comment fabriquer des fichiers météo ?
 -   (Gratuit) [InfoClimat](https://www.infoclimat.fr/opendata/), données brut à télécharger avec une API
 -   (Gratuit/€) [Best Free Alternatives to the Wunderground Weather API](https://medium.com/@imdipto/best-free-alternatives-to-the-wunderground-weather-api-21acb22450e6)
 -   (Gratuit) [National Solar Radiation Database](https://nsrdb.nrel.gov/) Source de données météorologiques utilisée par la plupart des outils ci-dessus. Vous devrez générer vos propres fichiers météo à partir des données.
--   (Gratuit) [Données RE2020](http://www.batiment-energiecarbone.fr/projet-de-documents-methode-pour-la-reglementation-a126.html)
+-   (Gratuit) [Données RE2020](https://rt-re-batiment.developpement-durable.gouv.fr/documents-complementaires-a706.html)
 -   (Gratuit) [La météo et le climat en Open Data](https://meteo.data.gouv.fr/), de Data Gouv Français
--   (Gratuit) [Les fichiers de la TRACC](https://data.ademe.fr/datasets?q=prospectives&sort=createdAt%3A1&topics=2t1Cs5dpUmklGH5jL4GMe,fJZXrdcRGP), par l'ADEME, en partenariat avec Météo-France, le CSTB et la DHUP
+-   (Gratuit) **[Les fichiers de la TRACC]**(https://data.ademe.fr/datasets?q=prospectives&sort=createdAt%3A1&topics=2t1Cs5dpUmklGH5jL4GMe,fJZXrdcRGP), par l'ADEME, en partenariat avec Météo-France, le CSTB et la DHUP
 -   (Gratuit) [Climate Data Store](https://cds.climate.copernicus.eu/), de Copernicus ECMWF
 -   (Gratuit) [ClimateCharts.net](https://climatecharts.net/), Une application permettant de créer des cartes météorologiques pour des lieux du monde entier
 -   (Gratuit) [PVGis](https://re.jrc.ec.europa.eu/pvg_tools/fr/), permet de fabriquer des TMY, (aide [par ici](https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/pvgis-tools/pvgis-typical-meteorological-year-tmy-generator_en))
 -   (Gratuit) [Meteostat Developers](https://dev.meteostat.net/), une plateforme ouverte (API) qui fournit un accès gratuit aux données météorologiques et climatiques historiques
 -   (Gratuit) [Shiny Weather Data](https://shinyweatherdata.com/), jeu de données de la réanalyse ERA5 fournit des estimations horaires d'un grand nombre de variables climatiques
 -   (Gratuit) [current and future projected weather files for building simulations in 15 major cities distributed across 10 climate zones worldwide](https://www.wdc-climate.de/ui/q?hierarchy_steps_ss=WDTF_Annex80_build_v1.0&entry_type_s=Dataset)
+-   (Gratuit) [ERA5 to EPW Converter](https://github.com/airboxlab/era5epw)
 
 Outils d'analyse météorologique
 ----------------------
