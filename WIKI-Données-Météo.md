@@ -115,6 +115,7 @@ Comment fabriquer des fichiers météo ?
 -   (Gratuit) [Shiny Weather Data](https://shinyweatherdata.com/), jeu de données de la réanalyse ERA5 fournit des estimations horaires d'un grand nombre de variables climatiques
 -   (Gratuit) [current and future projected weather files for building simulations in 15 major cities distributed across 10 climate zones worldwide](https://zenodo.org/records/7300024)
 -   (Gratuit) [ERA5 to EPW Converter](https://github.com/airboxlab/era5epw)
+-   (Gratuit) [Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api), pour télécharger des séries réelles. Open Meteo est une API météo open source qui offre un accès gratuit pour un usage non commercial.
 
 Outils d'analyse météorologique
 ----------------------
