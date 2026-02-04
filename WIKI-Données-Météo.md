@@ -18,7 +18,7 @@ Ces fichiers caractérisent une météo, une « année » donnée à un endroit 
 
 ![](https://github.com/Alliages/meteo/blob/main/Capture%20d'%C3%A9cran%202025-09-11%20132903.png)
 
-Le format un peu standard est **le fichier .epw** qui rassemble 35 informations au pas horaire et qui peut se lire avec un simple éditeur de texte (notepad) ou excel.
+Le format un peu standard est **le fichier .epw** qui rassemble 35 informations au pas horaire et qui peut se lire avec un simple éditeur de texte (notepad) ou excel. [voir par ici pour la description des EPW](https://bigladdersoftware.com/epx/docs/8-3/auxiliary-programs/energyplus-weather-file-epw-data-dictionary.html)
 
 En synthèse, on se sert des fichiers météos pour :
 - Conception adaptée et sélection des systèmes de chauffage, de ventilation et de climatisation
