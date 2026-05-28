@@ -84,6 +84,7 @@ Vous pouvez aussi, mais c'est **scientifiquement moins fiable**, faire de l'anal
 - [Climate Analogues](https://climate-analogues.climate.copernicus.eu/) de Copernicus
 - [Climate feel like](https://fitzlab.shinyapps.io/cityapp/) de [Matt Fitzpatrick](https://www.umces.edu/matt-fitzpatrick)
 
+![](https://github.com/Alliages/meteo/blob/main/Capture%20d'%C3%A9cran%202026-05-29%20002853.png)
 
 Climat urbain et ajustements météorologiques
 ---------------------------------
