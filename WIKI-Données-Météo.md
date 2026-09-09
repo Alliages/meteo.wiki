@@ -72,6 +72,7 @@ Attention, les fichiers météo du futur sont la plupart du temps des fichiers m
 - ($) [Meteonorm](https://meteonorm.com/en/), un logiciel très complet qui combine des sources de station météo et des modèles de calcul pour interpoler des fichiers météo. Il comprend trois scénarios du GIEC et permet des projections jusqu'en 2100.
 - [Utilisation de Meteonorm](https://www.manifeste-batiment-durable.fr/?STD-donnees-climatiques), une méthode pour créer des fichiers météonorm par un [collectif d'ingénieurs dans un manifeste](https://www.manifeste-batiment-durable.fr/)
 - (gratuit) [Future Weather Generator](https://future-weather-generator.adai.pt/), est une application Java destinée aux chercheurs et aux professionnels de la conception de bâtiments. L'application transforme les fichiers .epw, en fonction des futurs scénarios de changement climatique.
+- (Gratuit) [ClimateInsight Pro](https://climate-insight-pro.base44.app/), from Dr. Adil Sharag-Eldin : [Architectural Science](https://www.architectural-science.org/)
 - (gratuit et payant) [DRIAS](https://www.drias-climat.fr/), permet de fournir des sources de données (pas des .epw) sur la météo futur en France
 - (gratuit) [TRACC](https://data.ademe.fr/datasets?q=prospectives&sort=createdAt%3A1&topics=2t1Cs5dpUmklGH5jL4GMe,fJZXrdcRGP), 48 fichiers, pour les 8 zones thermiques, pour 3 évolutions possibles (+2°C, +2,7°C et +4°C par rapport à la période préindustrielle) et avec 2 scénarios de températures, un fichier médian et un fichier incluant un épisode de vague de chaleur parmi les 5 % de vagues de chaleur les plus sévères.
 - (gratuit, tuto) [Tuto : évaluer le besoin en climatisation avec un réchauffement de 4°C (ou comment réaliser des projections climatiques “TRACC”)](https://callendar.medium.com/tuto-r%C3%A9aliser-des-projections-climatique-pour-le-sc%C3%A9nario-4-c-du-plan-national-dadaptation-6529ab3d6522) par Callendar
@@ -93,6 +94,7 @@ Comment passer d'un fichier météo, souvent à l'extérieur des villes (aéropo
 
 - (Gratuit) [Urban Weather Generator - UWG](https://urbanmicroclimate.scripts.mit.edu/uwg.php), ancienne version. Également [disponible sur Github](https://github.com/hansukyang/UWG_Matlab) (nécessite Matlab). Mais surtout la dernière version python parfaitement fonctionnelle [UWG Python par Ladybug](https://github.com/ladybug-tools/uwg)
 - ($) [Meteonorm intègre l'ICU](https://meteonorm.com/en/changelog#meteonorm-7-3-3) via H2020 climate-fit.city
+- (Gratuit) [UHI Generator](https://uhi-weather-generator.base44.app/), from Dr. Adil Sharag-Eldin : [Architectural Science](https://www.architectural-science.org/)
 
 Sources des fichiers météo
 --------------------
@@ -141,6 +143,8 @@ Liste d'outils pour "regarder" les fichiers météo, les comparer trouver les in
 - (Gratuit) [DegreeDays](http://www.degreedays.net/) - outil en ligne pour générer des degrés-jours de chauffage et de refroidissement.
 - (Gratuit) [Indice de rigueur - Degrés-jours unifiés aux niveaux national, régional et départemental](https://www.statistiques.developpement-durable.gouv.fr/indice-de-rigueur-degres-jours-unifies-aux-niveaux-national-regional-et-departemental), les chiffres de l'état Français
 - (Gratuit) [Calcul des DJU](https://cegibat.grdf.fr/simulateur/calcul-dju), via CEGIBAT
+- (Gratuit) [Climate Analyzer](https://www.architectural-science.org/MyApps/ClimateAnalyzer.1.6.html), from Dr. Adil Sharag-Eldin : [Architectural Science](https://www.architectural-science.org/)
+
 
 Types d'analyses et de graphiques météorologiques
 --------------------------------------
